@@ -2,7 +2,7 @@
 
 :root {
     --primary-color: #047857;
-    --primary-light: #059669;
+    --primary-light: #65facc;
     --primary-dark: #065f46;
     --card-a-dark: #10b981;
     --myblue-non-hover: #04388c;
@@ -281,6 +281,10 @@ footer {
     padding: 0;
     background-color: transparent;
     border: none;
+}
+
+.author-list {
+    color: rgba(209, 205, 199, 0.75) !important;
 }
 
 /* Responsive Adjustments */
