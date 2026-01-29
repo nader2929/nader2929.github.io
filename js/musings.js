@@ -22,7 +22,8 @@ async function loadWritings() {
         const doc = parser.parseFromString(html, 'text/html');
         const links = doc.querySelectorAll('a[href$=".md"]');
         
-        const files = Array.from(links).map(link => link.getAttribute('href'));
+        var files = Array.from(links).map(link => link.getAttribute('href'));
+        files = Array.from(files).map(file => file.replace('writings/', ''));
         
         for (const file of files) {
             const writing = await loadWritingData(`writings/${file}`);
@@ -39,22 +40,36 @@ async function loadWritings() {
             return b.dateObj - a.dateObj;
         });
         
-        // Render sorted writings
-        writings.forEach(writing => {
-            const listItem = document.createElement('div');
-            listItem.className = 'col-12';
+        const listItem = document.createElement('div');
+        listItem.className = 'col-12';
+
+        if (writings.length > 0) {
+            // Render sorted writings
+            writings.forEach(writing => {
+                const writingItem = document.createElement('div');
+                writingItem.className = 'writing-list-item';
+                writingItem.innerHTML = `
+                        <h5 class="writing-title">
+                            <a href="writing.html?post=${writing.filename}" class="text-decoration-none">
+                                ${writing.title}
+                            </a>
+                        </h5>
+                        ${writing.date ? `<p class="writing-date">${writing.date}</p>` : ''}
+                `;
+                listItem.appendChild(writingItem);
+            });
+        }
+        else {
             listItem.innerHTML = `
                 <div class="writing-list-item">
-                    <h5 class="writing-title">
-                        <a href="writing.html?post=${writing.filename}" class="text-decoration-none">
-                            ${writing.title}
-                        </a>
+                    <p class="writing-title">
+                        I have not written and reviewed any of my musings enough to add them here yet. Who knows, maybe the next time you check this page that will have changed.
                     </h5>
-                    ${writing.date ? `<p class="writing-date">${writing.date}</p>` : ''}
                 </div>
             `;
-            writingsList.appendChild(listItem);
-        });
+        }
+        
+        writingsList.appendChild(listItem);
         
     } catch (error) {
         console.warn('Could not auto-load writings from directory:', error);

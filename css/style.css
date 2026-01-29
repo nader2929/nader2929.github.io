@@ -95,6 +95,15 @@ main {
     color: var(--primary-light);
 }
 
+.intro-card-text {
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.profile-picture{
+    max-width: 250px;
+}
+
 /* Navigation */
 .navbar {
     background-color: var(--dark-bg) !important;
