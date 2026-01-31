@@ -29,14 +29,24 @@ main {
     flex: 1;
     position: relative;
     z-index: 1;
-    background-image: url('../images/bg-pattern.svg');
+    background-image:linear-gradient(180deg,  rgba(2, 154, 50, 0.4) 0%, rgba(39, 111, 59, 0.2) 15%, rgba(4, 56, 41, 0.1) 35%),  url('../images/bg-pattern.svg');
     background-repeat: repeat;
     background-attachment: fixed;
 }
 
+.hero-index {
+    z-index: -1;
+}
+
+.hero-index::before {
+}
+
+.mt-5{
+    margin-top: 0;
+} 
+
 /* Hero Section */
 .hero {
-    background: linear-gradient(180deg,  rgba(2, 154, 50, 0.4) 0%, rgba(39, 111, 59, 0.2) 50%, rgba(4, 56, 41, 0.1) 100%);
     /* background-image: var(--bs-gradient); */
     color: var(--light-text);
     min-height: 400px;
@@ -54,7 +64,6 @@ main {
     right: 0;
     width: 300px;
     height: 300px;
-    background: radial-gradient(circle, rgba(4, 120, 87, 0.2) 0%, transparent 70%);
     border-radius: 50%;
 }
 

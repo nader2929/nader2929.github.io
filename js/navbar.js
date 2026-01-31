@@ -14,6 +14,9 @@ const navbarHTML = `
                     <a class="nav-link" href="index.html">Home</a>
                 </li>
                 <li class="nav-item">
+                    <a class="nav-link" href="work.html">Work</a>
+                </li>
+                <li class="nav-item">
                     <a class="nav-link" href="publications.html">Publications</a>
                 </li>
                 <li class="nav-item">
