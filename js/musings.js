@@ -100,7 +100,7 @@ async function loadWritingData(filepath) {
         }
         
         // Extract date if present
-        const dateMatch = markdown.match(/Date:\s*(.+)$/m);
+        const dateMatch = markdown.match(/### Date:\s*(.+)$/m);
         const dateString = dateMatch ? dateMatch[1].trim() : '';
         
         // Parse date string to Date object
