@@ -34,6 +34,17 @@ main {
     background-attachment: fixed;
 }
 
+a {
+    color: #10b981;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #11eba2;
+    text-decoration: underline;
+}
+
+
 .mt-5{
     margin-top: 0;
 } 

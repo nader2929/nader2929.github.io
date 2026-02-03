@@ -5,20 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Writing - Nader Sobhi</title>
-    <link rel="stylesheet" href="libraries/bootstrap-5.3.8-dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="/libraries/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/style.css">
 </head>
 
 <body>
     <!-- Navigation Bar (loaded from navbar.js) -->
     <div id="navbar-placeholder"></div>
-    <script src="js/navbar.js"></script>
+    <script src="/js/navbar.js"></script>
 
     <!-- Main Content -->
     <main class="py-5 flex-grow-1">
         <div class="container">
             <div id="writing-container">
-                <p class="text-center text-muted">Loading...</p>
+                <article class="writing-article">
+                <div class="markdown-content">
+                    <p class="text-center text-muted">Loading...</p>
+                </div>
+                <hr class="border-secondary mt-5 mb-4">
+                <div class="text-center">
+                    <a href="/musings.html" class="btn btn-outline-primary">← Back to Musings</a>
+                </div>
+            </article>
             </div>
         </div>
     </main>
@@ -30,10 +38,9 @@
         </div>
     </footer>
 
-    <script src="libraries/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+    <script src="/libraries/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/markdown-it@13.0.2/dist/markdown-it.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/writing.js"></script>
+    <script src="/js/main.js"></script>
 </body>
 
 </html>
