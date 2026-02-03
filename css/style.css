@@ -34,13 +34,6 @@ main {
     background-attachment: fixed;
 }
 
-.hero-index {
-    z-index: -1;
-}
-
-.hero-index::before {
-}
-
 .mt-5{
     margin-top: 0;
 } 
