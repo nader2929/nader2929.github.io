@@ -1,7 +1,7 @@
 // Shared navbar component
 // This script injects the navigation bar into all pages
 
-const navbarHTML = `
+var navbarHTML = `
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
     <div class="container-fluid">
         <a class="navbar-brand" href="index.html">Nader Sobhi</a>
@@ -37,6 +37,10 @@ const navbarHTML = `
 // Insert navbar at the beginning of body or replace placeholder
 document.addEventListener('DOMContentLoaded', function() {
     const navbarPlaceholder = document.getElementById('navbar-placeholder');
+    var currentPathParts = document.URL.split("/");
+    if(currentPathParts[currentPathParts.length - 2] == "musings"){
+        navbarHTML = navbarHTML.replaceAll("href=\"", "href=\"../");
+    }
     if (navbarPlaceholder) {
         navbarPlaceholder.innerHTML = navbarHTML;
     } else {
