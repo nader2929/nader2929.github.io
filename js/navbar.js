@@ -20,9 +20,6 @@ var navbarHTML = `
                     <a class="nav-link" href="publications.html">Publications</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="musings.html">Musings</a>
-                </li>
-                <li class="nav-item">
                     <a class="nav-link" href="personal.html">Personal</a>
                 </li>
                 <li class="nav-item">
